@@ -4,7 +4,7 @@
 💻 Passionate about **Java, Go, Distributed Systems, Microservices, and Software Architecture**  
 
 ### 👨‍💻 About Me  
-- **7+ years** of experience in designing and developing **scalable, high-availability distributed systems**.  
+- **8+ years** of experience in designing and developing **scalable, high-availability distributed systems**.  
 - Enthusiastic about **Microservices, DDD, EDD, TDD, and Hexagonal Architecture**.  
 - Exploring **Cloud Design Patterns, Event-Driven Architectures, and Observability in large-scale systems**.  
 - Writing about **software engineering** on [Medium](https://medium.com/@ceylanomer).  
